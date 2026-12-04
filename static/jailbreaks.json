@@ -24,7 +24,7 @@
         "firmwares": [{
             "models": ["all"],
             "min": "5.17.1",
-            "max": "5.20.2.0.1",
+            "max": "5.20.3",
             "outliers": {
                 "accepted": [],
                 "denied": []
