@@ -6,7 +6,7 @@
             "t": {{ .LinkTitle | jsonify }},
             "a": "{{ .RelPermalink }}",
             "c": {{ replace (replace (.RawContent | plainify | jsonify ) "\n" "\\n") "\r" "" }}
-        }{{- if lt $index (sub (len .Site.AllPages) 1) -}},{{- end -}}
+        }{{- if lt $index (sub (len {{- $total := 0 -}}{{- range hugo.Sites -}}{{- $total = add $total (len .Pages) -}}{{- end -}}{{- $total -}}) 1) -}},{{- end -}}
         {{- $index = add $index 1}}
     {{- end -}}
 {{- end -}}
