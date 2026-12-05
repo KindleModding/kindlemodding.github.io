@@ -15,13 +15,15 @@
             <div>
                 {{- $page := .page -}}
                 {{- $current := .current -}}
-                {{- range sort site.AllPages "Weight" -}}
-                    {{- if and (eq .Parent $page) (not .Params.navbar_exclude) -}}
-                        {{- $ctx := dict 
-                            "page" .
-                            "current" $current
-                        -}}
-                        {{ template "nav_item" $ctx }}
+                {{- range hugo.Sites -}}
+                    {{- range sort .Pages "Weight" -}}
+                        {{- if and (eq .Parent $page) (not .Params.navbar_exclude) -}}
+                            {{- $ctx := dict 
+                                "page" .
+                                "current" $current
+                            -}}
+                            {{ template "nav_item" $ctx }}
+                        {{- end -}}
                     {{- end -}}
                 {{- end -}}
             </div>
@@ -32,13 +34,15 @@
 {{- end -}}
 
     {{- $current := page -}}
-    {{- range sort site.AllPages "Weight" -}}
-        {{- if and (eq (.Path | strings.Count "/") 1) (not .Params.navbar_exclude) -}}
-            {{- $ctx := dict 
-                "page" .
-                "current" $current
-            -}}
-            {{ template "nav_item" $ctx }}
+    {{- range hugo.Sites -}}
+        {{- range sort .Pages "Weight" -}}
+            {{- if and (eq (.Path | strings.Count "/") 1) (not .Params.navbar_exclude) -}}
+                {{- $ctx := dict 
+                    "page" .
+                    "current" $current
+                -}}
+                {{ template "nav_item" $ctx }}
+            {{- end -}}
         {{- end -}}
     {{- end -}}
 
