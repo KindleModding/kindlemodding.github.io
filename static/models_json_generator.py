@@ -218,6 +218,15 @@ model_tuples = [
     ('KindlePaperWhite7Unknown_65N',                0x18B6, 'A2KGRYXQBPALXK'),  # 65N?
     ('KindlePaperWhite7Unknown_65P',                0x18B7, 'ASMDOPY4V8VQ4'),   # 65P?
     ('KindlePaperWhite7Unknown_65Q',                0x18B8, 'ASMDOPY4V8VQ4'),   # 65Q?
+    ('KindleColorSoft2Unknown_65R',                 0x18B9, 'A2VVFS6ISE528G'),  # 65R?
+    ('KindleColorSoft2Unknown_65T',                 0x18BB, 'A2VVFS6ISE528G'),  # 65T?
+    ('KindleColorSoft2Unknown_65S',                 0x18BA, 'A3U7I26D5HQ3UG'),  # 65S?
+    ('KindleColorSoft2Unknown_5R9',                 0x1729, 'A2VVFS6ISE528G'),  # 5R9?
+    ('KindleColorSoft2Unknown_5RB',                 0x172B, 'A2VVFS6ISE528G'),  # 5RB?
+    ('KindleColorSoft2Unknown_5RA',                 0x172A, 'A2VVFS6ISE528G'),  # 5RA?
+    ('KindleColorSoft2Unknown_5R7',                 0x1727, 'A3U7I26D5HQ3UG'),  # 5R7?
+    ('KindleColorSoft2Unknown_5R8',                 0x1728, 'A3U7I26D5HQ3UG'),  # 5R8?
+    ('KindleColorSoft2Unknown_5R6',                 0x1726, 'A3U7I26D5HQ3UG'),  # 5R6?
 	('KindleUnknown', 0x00),
 ]
 
@@ -323,6 +332,17 @@ def produce_jb_links(*jbs: JB) -> str:
 
 
 generationMap = [
+    {
+        "kindletool_names": ["KindleColorSoft2"],
+        "release_year": 2026,
+        "release_firmware": "5.20.x",
+        "generation_nicknames": ["CS2", "CS2SE"],
+        "amazon_name": "Kindle Colorsoft (2026 release)",
+        "last_firmware": "Not Yet Discontinued",
+        "platform": "Platjp5", # Platform Julep 5
+        "board": "Julep", 
+        "jailbreak": produce_jb_links(),
+    },
     {
         "kindletool_names": ["KindlePaperWhite7"],
         "release_year": 2026,
