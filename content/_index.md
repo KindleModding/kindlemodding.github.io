@@ -119,7 +119,7 @@ params:
 
 <script>
     function donate() {
-        const links = ["https://donate.hackerdude.tech", "https://ko-fi.com/penguins186", "https://ko-fi.com/sparklerfish", "https://ko-fi.com/yubaix", "https://ko-fi.com/fuzzyghosty", "https://ko-fi.com/notmarek", "https://ko-fi.com/scamdotnet1"];
+        const links = ["https://donate.hackerdude.tech", "https://ko-fi.com/penguins186", "https://ko-fi.com/sparklerfish", "https://ko-fi.com/yubaix", "https://ko-fi.com/fuzzyghosty", "https://ko-fi.com/notmarek", "https://ko-fi.com/scamdotnet1", "https://ko-fi.com/gc777"];
 
         document.location = links[Math.floor(Math.random() * links.length)];
     }
