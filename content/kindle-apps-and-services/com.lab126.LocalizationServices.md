@@ -14,3 +14,12 @@ title: com.lab126.LocalizationServices
 | updateContentPack | Int  | w      |       | TODO        |
 | refreshCache      | Str  | w      |       | TODO        |
 | newItemLanguage   | Str  | w      |       | TODO        |
+| allLanguages      | Str  | r      |       | TODO        |
+| chineseSortOrder  | Str  | rw     |       | TODO        |
+| defaultDictionary | Str  | w      |       | TODO        |
+| defaultLanguage   | Str  | w      |       | TODO        |
+| defaultLanguageData | Str  | r      |       | TODO        |
+| dictionaryLanguageData | Str  | r      |       | TODO        |
+| getTreatment      | Has  | rw     | [*NOT SHOWN*] | TODO        |
+| libraryURI        | Str  | r      |       | TODO        |
+| registerKWIS      | Str  | rw     |       | TODO        |

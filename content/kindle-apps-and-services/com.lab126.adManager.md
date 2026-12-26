@@ -16,3 +16,5 @@ title: com.lab126.adManager
 | buttonClicked    | Str  | w      |                   | TODO        |
 | adViewerMessage  | Str  | w      |                   | TODO        |
 | isAdUnitDevice   | Int  | r      | [1]               | TODO        |
+| contentFilteringPref | Int  | rw     |                   | TODO        |
+| recommendedAdsPref | Int  | rw     |                   | TODO        |

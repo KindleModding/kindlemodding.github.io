@@ -14,3 +14,4 @@ title: com.lab126.adRotationManager
 | nextAd                  | Str  | r      |       | TODO        |
 | startRotationController | Str  | r      | []    | TODO        |
 | peekNextAd              | Str  | r      |       | TODO        |
+| currentBackupAd         | Str  | r      |       | TODO        |

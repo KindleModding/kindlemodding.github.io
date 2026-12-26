@@ -11,3 +11,5 @@ title: com.lab126.JournalingService
 | ID        | Type | R/W/RW | Value | Description |
 |:---------:|:----:|:------:|:-----:|:-----------:|
 | isEnabled | Int  | r      | [1]   | TODO        |
+| isAnnotationEnabled | Int  | r      |       | TODO        |
+| setAnnotationEnabled | Int  | w      |       | TODO        |

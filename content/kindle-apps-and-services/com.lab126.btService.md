@@ -12,3 +12,4 @@ title: com.lab126.btService
 | isAudibleContentAvailable | Int  | r      | [0]   | TODO        |
 | isPfmAudibleSupported     | Int  | r      | [0]   | TODO        |
 | isAudibleAvailable        | Int  | r      | [0]   | TODO        |
+| isTTSReaderAvailable      | Int  | r      |       | TODO        |

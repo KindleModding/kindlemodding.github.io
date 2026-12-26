@@ -13,3 +13,4 @@ title: com.lab126.instantSearch
 | searchRequest           | Str  | w      |       | TODO        |
 | initializeSearch        | Int  | w      |       | TODO        |
 | storeSuggestionsRequest | Str  | w      |       | TODO        |
+| freetimeSuggestionsRequest | Str  | w      |       | TODO        |
