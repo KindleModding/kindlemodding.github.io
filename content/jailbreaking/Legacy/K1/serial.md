@@ -62,6 +62,13 @@ Other than the Kindle itself (duh), you will need some hardware to get the seria
 
 Now that we have a console, we can pretty easily get root access thanks to Amazon oversights, which I leveraged to first crack it via brute force, and then eventually discovered the script in the firmware that sets it on first boot, and thus exposed the formula that determines what the password gets set to.
 
+**tl;dr:** the password is generated via:
+
+`cat /proc/usid | xargs | md5sum | awk '{ print "fiona" substr($1, 8, 4) }'`
+
+
+For more details on how to brute-force, and how the password is initially set, read on!
+
 ### Brute-forcing the Password
 
 There are several oversights that make it embarrassingly trivial to crack the K1's root password.
