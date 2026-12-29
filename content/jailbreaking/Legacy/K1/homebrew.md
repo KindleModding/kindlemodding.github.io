@@ -52,7 +52,7 @@ The name Nell comes from _The Diamond Age_ by Nell Stephenson, from which The Ki
 To install an application, extract the folder to the Kindle drive, merging with existing folders.
 
 | Application/README | Download |
-|---|---|---|
+|---|---|
 | [Doom](https://github.com/KindleModding/Nell/tree/main/apps/doom) | [Doom.zip](https://github.com/KindleModding/Nell/releases/latest/download/Doom.zip) |
 | [Frotz](https://github.com/KindleModding/Nell/tree/main/apps/frotz) | [Frotz.zip](https://github.com/KindleModding/Nell/releases/latest/download/Frotz.zip) |
 | [NetHack](https://github.com/KindleModding/Nell/tree/main/apps/nethack) | [NetHack.zip](https://github.com/KindleModding/Nell/releases/latest/download/NetHack.zip) |
