@@ -216,8 +216,8 @@
         }]
     },
     {
-        "name": "LEGACY",
-        "url": "/jailbreaking/Legacy/index.html",
+        "name": "K1/Nell",
+        "url": "/jailbreaking/Legacy/K1/index.html",
         "registration": false,
         "ads": false,
         "models": ["K1"],
