@@ -26,6 +26,9 @@ Véra is a jailbreak released on 10/08/26 by [Ava](https://ko-fi.com/yubaix) and
 > [!INFO]
 > If you face any difficulty in following these guides, please navigate to the [troubleshooting](#troubleshooting) section, and/or make a ticket in the KindleModding Discord support forums/Community Reddit.
 
+> [!WARNING]
+> On firmwares 5.20.1 and above, use Véra at your own risk. These firmwares are prone to bootloops and running Véra seems to be a possible trigger. Amazon has been known to provide replacements for Kindles affected by these bootloops.
+
 ## Installation Guide
 
 If you would like, you may also follow a [video form of this guide](https://youtu.be/2Q2YrYeWJ-s).

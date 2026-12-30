@@ -9,4 +9,4 @@ title: com.lab126.readnow
 
 | ID       | Type | R/W/RW | Value | Description |
 |:--------:|:----:|:------:|:-----:|:-----------:|
-| openBook | Str  | w      |       | TODO        |
+| openBook | Str  | w      |       | Legacy method to open books; broken on newer firmwares, use [appmgrd's](./com.lab126.appmgrd.html) `start` property instead        |
