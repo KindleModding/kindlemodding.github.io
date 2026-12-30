@@ -35,3 +35,5 @@ title: com.lab126.system
 | deviceLocaleSelected    | Str  | w      |                                                                                                                   | TODO        |
 | boardid                 | Str  | r      | [xxxxxxxxxxxxxxxx]                                                                                                | TODO        |
 | takeScreenShot          | Str  | w      |                                                                                                                   | TODO        |
+| userstoreCreatedTime    | Str  | r      |                                                                                                                   | TODO        |
+| varLocalCreatedTime     | Str  | r      |                                                                                                                   | TODO        |

@@ -13,3 +13,23 @@ title: com.lab126.household
 | activeProfile                 | Str  | r      |         | TODO        |
 | activeAdultProfile            | Str  | r      |         | TODO        |
 | linkSecondaryAdultToHousehold | Str  | w      |         | TODO        |
+| addHousehold                  | Str  | w      |         | TODO        |
+| authenticateAdultProfile      | Has  | rw     | [*NOT SHOWN*] | TODO        |
+| finalizeChildProfile          | Str  | w      |         | TODO        |
+| finalizeChildProfileRemoval   | Str  | w      |         | TODO        |
+| getActiveProfileRoleAndId     | Str  | r      |         | TODO        |
+| getActiveProfileRoleAndName   | Str  | r      |         | TODO        |
+| getAllProfiles                | Str  | r      |         | TODO        |
+| getChildProfileById           | Has  | rw     | [*NOT SHOWN*] | TODO        |
+| getCustomerDevicesInfo        | Has  | rw     | [*NOT SHOWN*] | TODO        |
+| getHouseholdId                | Str  | r      |         | TODO        |
+| isBookSharingEnabled          | Has  | rw     | [*NOT SHOWN*] | TODO        |
+| isGlobalSharingEnabled        | Has  | rw     | [*NOT SHOWN*] | TODO        |
+| paymentInfo                   | Str  | rw     |         | TODO        |
+| removeHousehold               | Str  | w      |         | TODO        |
+| resetActiveProfile            | Str  | w      |         | TODO        |
+| setBookSharing                | Str  | w      |         | TODO        |
+| setCustomerDevicesInfo        | Str  | w      |         | TODO        |
+| setGlobalSharing              | Str  | w      |         | TODO        |
+| syncHousehold                 | Int  | w      |         | TODO        |
+| updateChildProfile            | Str  | w      |         | TODO        |

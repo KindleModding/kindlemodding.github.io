@@ -22,3 +22,9 @@ title: com.lab126.booklet.home
 | unload            | Str  | w      |       | TODO        |
 | startresult       | Str  | w      |       | TODO        |
 | deleteOOBE        | Str  | w      |       | TODO        |
+| deleteOOBETutorial | Str  | w      |       | TODO        |
+| getChildTutorialViewed | Has  | rw     | [*NOT SHOWN*] | TODO        |
+| oobeInitiated     | Int  | r      |       | TODO        |
+| setChildCAADMonitorAcknowledged | Str  | w      |       | TODO        |
+| setChildTutorialViewed | Str  | w      |       | TODO        |
+| share             | Str  | w      |       | TODO        |

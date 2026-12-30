@@ -22,3 +22,10 @@ title: com.lab126.kaf
 | logMask             | Str  | rw     | [crit | error | warn | info (0x7800000)] | TODO        |
 | dumpHeapUsage       | Str  | r      |                                          | TODO        |
 | dumpNativeHeapStats | Str  | w      |                                          | TODO        |
+| currentDisplayMode  | Int  | rw     |                                          | TODO        |
+| ondemand            | Has  | rw     | [*NOT SHOWN*]                            | TODO        |
+| ondemand_string_prop | Str  | w      |                                          | TODO        |
+| purgeSoftRefs       | Str  | w      |                                          | TODO        |
+| setManualTime       | Str  | w      |                                          | TODO        |
+| sunriseTime         | Has  | rw     | [*NOT SHOWN*]                            | TODO        |
+| sunsetTime          | Has  | rw     | [*NOT SHOWN*]                            | TODO        |

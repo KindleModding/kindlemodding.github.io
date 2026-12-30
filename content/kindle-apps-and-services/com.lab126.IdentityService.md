@@ -12,3 +12,5 @@ title: com.lab126.IdentityService
 | invalidateAccessToken | Str  | w      |               | TODO        |
 | refreshCache          | Str  | w      |               | TODO        |
 | accessToken           | Has  | rw     | [*NOT SHOWN*] | TODO        |
+| mykUrl                | Str  | r      |               | TODO        |
+| refreshToken          | Has  | rw     | [*NOT SHOWN*] | TODO        |

@@ -11,3 +11,8 @@ title: com.lab126.reader.languagelayer
 | ID    | Type | R/W/RW | Value | Description |
 |:-----:|:----:|:------:|:-----:|:-----------:|
 | reset | Str  | w      |       | TODO        |
+| getDownloadStatus | Str  | r      |       | TODO        |
+| getHidden | Str  | r      |       | TODO        |
+| showDifficulty | Str  | w      |       | TODO        |
+| wordWiseDecorations | Has  | rw     | [*NOT SHOWN*] | TODO        |
+| wordwiseSidecarAvailableCurrentBook | Str  | r      |       | TODO        |

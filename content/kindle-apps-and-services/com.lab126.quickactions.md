@@ -11,3 +11,4 @@ title: com.lab126.quickactions
 |:------------------:|:----:|:------:|:-----:|:-----------:|
 | toggleAirplaneMode | Str  | w      |       | TODO        |
 | syncAndCheck       | Str  | w      |       | TODO        |
+| getSyncState       | Str  | r      |       | TODO        |
