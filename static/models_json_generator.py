@@ -396,9 +396,12 @@ generationMap = [
         "platform": "Bellatrix",
         "board": "Rossini",
         "jailbreak": produce_jb_links(
+			JB("SpiderCat 5.16.3 - 5.19.5", "/jailbreaking/SpiderCat"),
             JB("Sanctuary 5.16.4 - 5.18.3", "/jailbreaking/Sanctuary"),
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
             JB("AdBreak 5.18.1 - 5.18.5.0.1", "/jailbreaking/AdBreak"),
+			JB("Shadow 5.19.4 - 5.19.6", "/jailbreaking/Shadow"),
+			JB("Véra < 5.17.1", "/jailbreaking/Vera"),
         ),
     },
     {
@@ -411,9 +414,12 @@ generationMap = [
         "platform": "Bellatrix4",
         "board": "Sangria",
         "jailbreak": produce_jb_links(
+			JB("SpiderCat 5.16.3 - 5.19.5", "/jailbreaking/SpiderCat"),
             JB("Sanctuary 5.16.4 - 5.18.3", "/jailbreaking/Sanctuary"),
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
             JB("AdBreak 5.18.1 - 5.18.5.0.1", "/jailbreaking/AdBreak"),
+			JB("Shadow 5.19.4 - 5.19.6", "/jailbreaking/Shadow"),
+			JB("Véra < 5.17.1", "/jailbreaking/Vera"),
         ),
     },
     {
@@ -426,8 +432,11 @@ generationMap = [
         "platform": "Bellatrix3",
         "board": "Pisco",
         "jailbreak": produce_jb_links(
+			JB("SpiderCat 5.16.3 - 5.19.5", "/jailbreaking/SpiderCat"),
             JB("Sanctuary 5.16.4 - 5.18.3", "/jailbreaking/Sanctuary"),
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
+			JB("Shadow 5.19.4 - 5.19.6", "/jailbreaking/Shadow"),
+			JB("Véra < 5.17.1", "/jailbreaking/Vera"),
         ),
     },
     {
@@ -440,8 +449,11 @@ generationMap = [
         "platform": "Bellatrix4",
         "board": "Seabreeze",
         "jailbreak": produce_jb_links(
+			JB("SpiderCat 5.16.3 - 5.19.5", "/jailbreaking/SpiderCat"),
             JB("Sanctuary 5.16.4 - 5.18.3", "/jailbreaking/Sanctuary"),
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
+			JB("Shadow 5.19.4 - 5.19.6", "/jailbreaking/Shadow"),
+			JB("Véra < 5.17.1", "/jailbreaking/Vera"),
         ),
     },
     # Kindle Scribe, released December 2022 on FW 5.16.0
@@ -455,10 +467,13 @@ generationMap = [
         "platform": "Bellatrix3",
         "board": "Barolo",
         "jailbreak": produce_jb_links(
+			JB("SpiderCat 5.16.3 - 5.19.5", "/jailbreaking/SpiderCat"),
             JB("Sanctuary 5.16.4 - 5.18.3", "/jailbreaking/Sanctuary"),
             JB("WinterBreak2 < 5.16.4", "/jailbreaking/WinterBreak2"),
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
             JB("AdBreak 5.18.1 - 5.18.5.0.1", "/jailbreaking/AdBreak"),
+			JB("Shadow 5.19.4 - 5.19.6", "/jailbreaking/Shadow"),
+			JB("Véra < 5.17.1", "/jailbreaking/Vera"),
         ),
     },
     # Kindle Basic 4, released October 12 2022 on FW 5.15.0
@@ -472,11 +487,13 @@ generationMap = [
         "platform": "Bellatrix",
         "board": "Cava",
         "jailbreak": produce_jb_links(
+			JB("SpiderCat 5.16.3 - 5.19.5", "/jailbreaking/SpiderCat"),
             JB("Sanctuary 5.16.4 - 5.18.3", "/jailbreaking/Sanctuary"),
             JB("WinterBreak2 < 5.16.4", "/jailbreaking/WinterBreak2"),
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
             JB("SpringBreak 5.19.2(.0.1)", "/jailbreaking/SpringBreak"),
             JB("AdBreak 5.18.1 - 5.18.5.0.1", "/jailbreaking/AdBreak"),
+			JB("Véra < 5.17.1", "/jailbreaking/Vera"),
         ),
     },
     # Kindle PaperWhite 5, released October 27 2021 on FW 5.14.0
@@ -490,11 +507,13 @@ generationMap = [
         "platform": "Bellatrix",
         "board": "Malbec",
         "jailbreak": produce_jb_links(
+			JB("SpiderCat 5.16.3 - 5.19.5", "/jailbreaking/SpiderCat"),
             JB("Sanctuary 5.16.4 - 5.18.3", "/jailbreaking/Sanctuary"),
             JB("WinterBreak2 < 5.16.4", "/jailbreaking/WinterBreak2"),
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
             JB("SpringBreak 5.19.2(.0.1)", "/jailbreaking/SpringBreak"),
             JB("AdBreak 5.18.1 - 5.18.5.0.1", "/jailbreaking/AdBreak"),
+			JB("Véra < 5.17.1", "/jailbreaking/Vera"),
         ),
     },
     # Kindle Oasis 3, released July 24 2019 on FW 5.12.0
@@ -508,6 +527,7 @@ generationMap = [
         "platform": "Zelda",
         "board": "Stinger",
         "jailbreak": produce_jb_links(
+			JB("SpiderCat 5.16.3 - 5.19.5", "/jailbreaking/SpiderCat"),
             JB("Sanctuary 5.16.4 - 5.18.3", "/jailbreaking/Sanctuary"),
             JB("WinterBreak2 < 5.16.4", "/jailbreaking/WinterBreak2"),
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
@@ -524,6 +544,7 @@ generationMap = [
         "platform": "Rex",
         "board": "Jaeger",
         "jailbreak": produce_jb_links(
+			JB("SpiderCat 5.16.3 - 5.19.5", "/jailbreaking/SpiderCat"),
             JB("Sanctuary 5.16.4 - 5.18.3", "/jailbreaking/Sanctuary"),
             JB("WinterBreak2 < 5.16.4", "/jailbreaking/WinterBreak2"),
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
@@ -542,6 +563,7 @@ generationMap = [
         "platform": "Rex",
         "board": "Moonshine",
         "jailbreak": produce_jb_links(
+			JB("SpiderCat 5.16.3 - 5.19.5", "/jailbreaking/SpiderCat"),
             JB("Sanctuary 5.16.4 - 5.18.3", "/jailbreaking/Sanctuary"),
             JB("WinterBreak2 < 5.16.4", "/jailbreaking/WinterBreak2"),
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
