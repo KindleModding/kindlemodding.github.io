@@ -37,7 +37,7 @@ If you are familiar with package managers such as <code>apt-get</code>, this wil
 
 KOReader has an extendable plugins mechanism, as is documented on <a href="https://koreader.rocks">koreader.rocks</a>.
 
-Some fan-favourite homebrew, such as <a href="https://github.com/doctorhetfield-cmd/simpleui.koplugin">SimpleUI</a> and <a href="https://github.com/AnthonyGress/zen_ui.koplugin">ZenUI</a> takes shape as a KOPlugin.
+Some fan-favourite homebrew, such as <a href="https://github.com/doctorhetfield-cmd/simpleui.koplugin">SimpleUI</a> and <a href="https://github.com/xZenLabs/zen-os">ZenOS</a> takes shape as a KOPlugin.
 
 To install them manually, you copy them into <code>/koreader/plugins</code> when you plug the Kindle into a computer.
 
