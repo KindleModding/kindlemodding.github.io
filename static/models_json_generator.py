@@ -399,6 +399,7 @@ generationMap = [
             JB("Sanctuary 5.16.4 - 5.18.3", "/jailbreaking/Sanctuary"),
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
             JB("AdBreak 5.18.1 - 5.18.5.0.1", "/jailbreaking/AdBreak"),
+			JB("Shadow 5.19.4 - 5.19.6", "/jailbreaking/Shadow"),
         ),
     },
     {
@@ -414,6 +415,7 @@ generationMap = [
             JB("Sanctuary 5.16.4 - 5.18.3", "/jailbreaking/Sanctuary"),
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
             JB("AdBreak 5.18.1 - 5.18.5.0.1", "/jailbreaking/AdBreak"),
+			JB("Shadow 5.19.4 - 5.19.6", "/jailbreaking/Shadow"),
         ),
     },
     {
@@ -428,6 +430,7 @@ generationMap = [
         "jailbreak": produce_jb_links(
             JB("Sanctuary 5.16.4 - 5.18.3", "/jailbreaking/Sanctuary"),
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
+			JB("Shadow 5.19.4 - 5.19.6", "/jailbreaking/Shadow"),
         ),
     },
     {
@@ -442,6 +445,7 @@ generationMap = [
         "jailbreak": produce_jb_links(
             JB("Sanctuary 5.16.4 - 5.18.3", "/jailbreaking/Sanctuary"),
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
+			JB("Shadow 5.19.4 - 5.19.6", "/jailbreaking/Shadow"),
         ),
     },
     # Kindle Scribe, released December 2022 on FW 5.16.0
@@ -459,6 +463,7 @@ generationMap = [
             JB("WinterBreak2 < 5.16.4", "/jailbreaking/WinterBreak2"),
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
             JB("AdBreak 5.18.1 - 5.18.5.0.1", "/jailbreaking/AdBreak"),
+			JB("Shadow 5.19.4 - 5.19.6", "/jailbreaking/Shadow"),
         ),
     },
     # Kindle Basic 4, released October 12 2022 on FW 5.15.0
