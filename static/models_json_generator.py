@@ -401,6 +401,7 @@ generationMap = [
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
             JB("AdBreak 5.18.1 - 5.18.5.0.1", "/jailbreaking/AdBreak"),
 			JB("Shadow 5.19.4 - 5.19.6", "/jailbreaking/Shadow"),
+			JB("Véra < 5.17.1", "/jailbreaking/Vera"),
         ),
     },
     {
@@ -418,6 +419,7 @@ generationMap = [
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
             JB("AdBreak 5.18.1 - 5.18.5.0.1", "/jailbreaking/AdBreak"),
 			JB("Shadow 5.19.4 - 5.19.6", "/jailbreaking/Shadow"),
+			JB("Véra < 5.17.1", "/jailbreaking/Vera"),
         ),
     },
     {
@@ -434,6 +436,7 @@ generationMap = [
             JB("Sanctuary 5.16.4 - 5.18.3", "/jailbreaking/Sanctuary"),
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
 			JB("Shadow 5.19.4 - 5.19.6", "/jailbreaking/Shadow"),
+			JB("Véra < 5.17.1", "/jailbreaking/Vera"),
         ),
     },
     {
@@ -450,6 +453,7 @@ generationMap = [
             JB("Sanctuary 5.16.4 - 5.18.3", "/jailbreaking/Sanctuary"),
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
 			JB("Shadow 5.19.4 - 5.19.6", "/jailbreaking/Shadow"),
+			JB("Véra < 5.17.1", "/jailbreaking/Vera"),
         ),
     },
     # Kindle Scribe, released December 2022 on FW 5.16.0
@@ -469,6 +473,7 @@ generationMap = [
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
             JB("AdBreak 5.18.1 - 5.18.5.0.1", "/jailbreaking/AdBreak"),
 			JB("Shadow 5.19.4 - 5.19.6", "/jailbreaking/Shadow"),
+			JB("Véra < 5.17.1", "/jailbreaking/Vera"),
         ),
     },
     # Kindle Basic 4, released October 12 2022 on FW 5.15.0
@@ -488,6 +493,7 @@ generationMap = [
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
             JB("SpringBreak 5.19.2(.0.1)", "/jailbreaking/SpringBreak"),
             JB("AdBreak 5.18.1 - 5.18.5.0.1", "/jailbreaking/AdBreak"),
+			JB("Véra < 5.17.1", "/jailbreaking/Vera"),
         ),
     },
     # Kindle PaperWhite 5, released October 27 2021 on FW 5.14.0
@@ -507,6 +513,7 @@ generationMap = [
             JB("WinterBreak < 5.18.1", "/jailbreaking/WinterBreak"),
             JB("SpringBreak 5.19.2(.0.1)", "/jailbreaking/SpringBreak"),
             JB("AdBreak 5.18.1 - 5.18.5.0.1", "/jailbreaking/AdBreak"),
+			JB("Véra < 5.17.1", "/jailbreaking/Vera"),
         ),
     },
     # Kindle Oasis 3, released July 24 2019 on FW 5.12.0
